@@ -1,17 +1,11 @@
 # 👋 Hey, I'm Prince Kardani!
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=750&height=60&lines=Aspiring+Software+Developer;C%2B%2B+%7C+Data+Structures+%26+Algorithms;Full+Stack+Developer;Exploring+AI+%26+Machine+Learning;Building+Ideas+Into+Reality+%F0%9F%9A%80](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=25\&duration=2500\&pause=800\&color=00E5FF\&center=true\&vCenter=true\&width=750\&height=60\&lines=Aspiring+Software+Developer;C%2B%2B+%7C+Data+Structures+%26+Algorithms;Full+Stack+Developer;Exploring+AI+%26+Machine+Learning;Building+Ideas+Into+Reality+%F0%9F%9A%80)" alt="Typing SVG" />
-\</p>
+![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=750&height=60&lines=Aspiring+Software+Developer;C%2B%2B+%7C+Data+Structures+%26+Algorithms;Full+Stack+Developer;Exploring+AI+%26+Machine+Learning)
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:020024,50:090979,100:00D4FF&height=3&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0:020024,50:090979,100:00D4FF\&height=3\&section=header)" width="100%"/>
-\</p>
+![Profile Views](https://komarev.com/ghpvc/?username=Prince2209&label=PROFILE+VIEWS&color=00d4ff&style=for-the-badge)
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=Prince2209&label=PROFILE+VIEWS&color=00d4ff&style=for-the-badge](https://komarev.com/ghpvc/?username=Prince2209\&label=PROFILE+VIEWS\&color=00d4ff\&style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/github/followers/Prince2209?label=FOLLOWERS&style=for-the-badge&color=7B61FF](https://img.shields.io/github/followers/Prince2209?label=FOLLOWERS\&style=for-the-badge\&color=7B61FF)" />
-\</p>
+![Followers](https://img.shields.io/github/followers/Prince2209?label=FOLLOWERS&style=for-the-badge&color=7B61FF)
+
 
 ## 🚀 About Me
 
@@ -38,11 +32,11 @@ interests:
 - 🤖 Exploring AI, Machine Learning and Generative AI.
 - 🎯 Focused on becoming a skilled software developer.
 
+
 ## ⚡ Tech Arsenal
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=cpp,c,java,python,js,html,css,react,nodejs,express,dotnet,mysql,git,github,vscode,visualstudio&perline=8&theme=dark](https://skillicons.dev/icons?i=cpp,c,java,python,js,html,css,react,nodejs,express,dotnet,mysql,git,github,vscode,visualstudio\&perline=8\&theme=dark)" />
-\</p>
+![Tech Stack](https://skillicons.dev/icons?i=cpp,c,java,python,js,html,css,react,nodejs,express,dotnet,mysql,git,github,vscode,visualstudio&perline=8&theme=dark)
+
 
 ## 📊 GitHub Analytics
 
@@ -57,11 +51,11 @@ interests:
 &#x20; \<img width="80%" src="[https://streak-stats.demolab.com?user=Prince2209&theme=tokyonight&hide_border=true&background=0D1117&ring=00E5FF&fire=FF6B6B&currStreakLabel=00E5FF](https://streak-stats.demolab.com?user=Prince2209\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=00E5FF\&fire=FF6B6B\&currStreakLabel=00E5FF)" />
 \</p>
 
+
 ## 🧊 3D Contribution Graph
 
-\<p align="center">
-&#x20; \<img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D GitHub contribution graph" />
-\</p>
+![3D Contribution Graph](./profile-3d-contrib/profile-green-animate.svg)
+
 
 ## 📈 Contribution Activity
 
